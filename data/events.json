@@ -1,60 +1,6 @@
 {
-  "lastUpdated": "2026-11-27T17:16",
+  "lastUpdated": "2026-11-28T16:13",
   "events": [
-    {
-      "id": "2026-11-27-22",
-      "date": "2026-11-27",
-      "title": "Opening Weekend: Independence Blue Cross RiverRink Winterfest (27–29 Nov)",
-      "about": "Opening weekend — ice skating, festive food and drinks, games, rides, Holiday Tree Lighting by PECO.",
-      "organiser": "Independence Blue Cross RiverRink (listed by ISSS)",
-      "start": "11:00 AM",
-      "end": "11:00 PM",
-      "durationMin": 720,
-      "where": "Blue Cross RiverRink, 101 South Columbus Boulevard",
-      "campus": "Off campus — Philly",
-      "virtual": false,
-      "places": [],
-      "food": "Yes — festive food and drinks available to buy",
-      "free": "Not stated in email",
-      "cost": "unknown",
-      "registration": null,
-      "link": null,
-      "linkNote": null,
-      "notes": "Runs Fri 27 – Sun 29 Nov, same hours each day.",
-      "category": "festive",
-      "poster": null
-    },
-    {
-      "id": "2026-11-27-23",
-      "date": "2026-11-27",
-      "title": "The Cathedral Classic — Day 1",
-      "about": "Thanksgiving weekend basketball tournament at the Palestra. Penn hosts Bucknell, Buffalo, LaSalle and Towson; two games each day.",
-      "organiser": "Penn Athletics (listed by ISSS)",
-      "start": "3:30 PM",
-      "end": null,
-      "durationMin": null,
-      "where": "Palestra",
-      "campus": "On campus",
-      "virtual": false,
-      "places": [
-        {
-          "name": "The Palestra",
-          "lat": 39.9514,
-          "lng": -75.18864,
-          "color": "#9c5540",
-          "kind": "building"
-        }
-      ],
-      "food": null,
-      "free": "No — tickets for sale",
-      "cost": "paid",
-      "registration": "Yes — Buy Tickets",
-      "link": null,
-      "linkNote": null,
-      "notes": "Also on Sat 28 Nov, 3:30pm.",
-      "category": "festive",
-      "poster": null
-    },
     {
       "id": "2026-11-28-24",
       "date": "2026-11-28",
