@@ -1,37 +1,6 @@
 {
-  "lastUpdated": "2026-11-28T16:13",
+  "lastUpdated": "2026-11-29T16:25",
   "events": [
-    {
-      "id": "2026-11-28-24",
-      "date": "2026-11-28",
-      "title": "The Cathedral Classic — Day 2",
-      "about": "See 27 Nov entry.",
-      "organiser": "Penn Athletics (listed by ISSS)",
-      "start": "3:30 PM",
-      "end": null,
-      "durationMin": null,
-      "where": "Palestra",
-      "campus": "On campus",
-      "virtual": false,
-      "places": [
-        {
-          "name": "The Palestra",
-          "lat": 39.9514,
-          "lng": -75.18864,
-          "color": "#9c5540",
-          "kind": "building"
-        }
-      ],
-      "food": null,
-      "free": "No — tickets for sale",
-      "cost": "paid",
-      "registration": "Yes — Buy Tickets",
-      "link": null,
-      "linkNote": null,
-      "notes": null,
-      "category": "social",
-      "poster": null
-    },
     {
       "id": "2026-11-30-25",
       "date": "2026-11-30",
