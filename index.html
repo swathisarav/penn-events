@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
   <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
-  <link href="style.css?v=2026-11-28b" rel="stylesheet">
+  <link href="style.css?v=2026-12-03a" rel="stylesheet">
   <script>
     // Google Analytics 4: visit counts only. Paste the Measurement ID (G-XXXXXXXXXX) below;
     // leave it empty to turn analytics off. Google signals and ad personalisation are disabled.
@@ -59,6 +59,11 @@
 
   <main class="layout">
     <aside class="sidebar" aria-label="Event list">
+      <div class="search" role="search">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="6.5" cy="6.5" r="4.5"/><path d="M10 10l4.5 4.5"/></svg>
+        <input type="search" id="search" placeholder="Search all upcoming events…" aria-label="Search events by keyword" autocomplete="off" spellcheck="false">
+        <button class="search-clear" id="search-clear" aria-label="Clear search" title="Clear search" hidden>✕</button>
+      </div>
       <nav class="days" id="days" aria-label="Choose a day"></nav>
       <div class="filters" id="filters">
         <span class="quick-filters" id="quick-filters" role="group" aria-label="Quick filters"></span>
@@ -135,6 +140,6 @@
   </dialog>
 
   <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
-  <script src="app.js?v=2026-11-28b"></script>
+  <script src="app.js?v=2026-12-03a"></script>
 </body>
 </html>

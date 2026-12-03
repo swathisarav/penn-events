@@ -113,6 +113,27 @@ h1 { font-family: var(--display); font-size: 20px; letter-spacing: .04em; margin
 .day[aria-selected="true"] .dname, .day[aria-selected="true"] .dcount { color: var(--on-ink-2); }
 .day:hover:not([aria-selected="true"]) { background: var(--paper-2); }
 
+/* Keyword search */
+.search {
+  display: flex; align-items: center; gap: 8px; padding: 0 12px 0 16px;
+  border-bottom: 1px solid var(--line); background: var(--paper); flex-shrink: 0;
+}
+.search svg { width: 14px; height: 14px; flex-shrink: 0; color: var(--ink-2); }
+.search input {
+  flex: 1; min-width: 0; border: 0; background: transparent; color: var(--ink);
+  font: inherit; font-size: 12px; letter-spacing: .04em; padding: 11px 0; outline: none;
+}
+.search input::placeholder { color: var(--ink-2); }
+.search input::-webkit-search-cancel-button { display: none; }
+.search:focus-within { box-shadow: inset 0 -2px 0 var(--ink); }
+.search-clear { border: 0; background: transparent; color: var(--ink-2); padding: 4px 6px; font-size: 12px; }
+.search-clear:hover { color: var(--ink); }
+.search-clear[hidden] { display: none; }
+.days.searching .day[aria-selected="true"] { background: transparent; color: inherit; }
+.days.searching .day[aria-selected="true"] .dname, .days.searching .day[aria-selected="true"] .dcount { color: var(--ink-2); }
+.card-meta .date { font-weight: 600; }
+.card h3 mark { background: var(--ink); color: var(--paper); padding: 0 2px; }
+
 .days, .filters, .filter-panel, .count, .side-foot { flex-shrink: 0; }
 .quick-filters { display: contents; }
 .filter-toggle, .filter-clear {

@@ -13,7 +13,7 @@
   const CATEGORY_LABEL = { academic: "ACADEMIC", career: "CAREER", festive: "FESTIVE", food: "FOOD", social: "SOCIAL" };
 
   const $ = (s) => document.querySelector(s);
-  const state = { data: null, day: null, filters: new Set(), markers: [], popup: null, is3d: true, today: null };
+  const state = { data: null, day: null, filters: new Set(), markers: [], popup: null, is3d: true, today: null, q: "" };
 
   // ───────────────────────── utilities
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) =>
@@ -333,9 +333,32 @@
     $("#filter-clear").hidden = !state.filters.size;
   }
 
+  // ───────────────────────── keyword search
+  // Every word typed must appear in the title or description (any order, any case), matched
+  // from the start of a word: "ai" finds "AI" but not "pause"; "career" finds "careers".
+  // Searches all loaded events from today onward; the filters still apply on top.
+  const terms = () => state.q.toLowerCase().split(/\s+/).filter(Boolean);
+  const searching = () => terms().length > 0;
+  const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const termRe = (t) => (/^\w/.test(t) ? "\\b" : "") + reEsc(t);
+  const matches = (e, ts) => {
+    const hay = `${e.title || ""} ${e.about || ""}`;
+    return ts.every((t) => new RegExp(termRe(t), "i").test(hay));
+  };
+  function markTerms(text) {             // escape, then wrap the matched words in <mark>
+    const ts = terms();
+    if (!ts.length) return esc(text);
+    return String(text).split(new RegExp(`(${ts.map(termRe).join("|")})`, "gi"))
+      .map((part, i) => (i % 2 ? `<mark>${esc(part)}</mark>` : esc(part))).join("");
+  }
+
   function dayEvents() {
-    const evs = state.data.events.filter((e) => e.date === state.day);
-    return evs.map((e, i) => ({ ...e, idx: pad(i + 1) })).filter(passesFilters);
+    const ts = terms();
+    const evs = ts.length
+      ? state.data.events.filter((e) => e.date >= state.today && matches(e, ts))
+        .sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0))
+      : state.data.events.filter((e) => e.date === state.day);
+    return evs.filter(passesFilters);
   }
 
   function renderDays() {
@@ -350,7 +373,7 @@
         <span class="dcount">${n || "–"}</span></button>`;
     }).join("");
     $("#days").innerHTML = html;
-    $("#days").querySelectorAll(".day").forEach((b) => b.addEventListener("click", () => selectDay(b.dataset.day)));
+    $("#days").querySelectorAll(".day").forEach((b) => b.addEventListener("click", () => { setQuery("", false); selectDay(b.dataset.day); }));
   }
 
   function card(e) {
@@ -369,8 +392,8 @@
     return `<article class="card ${st}" data-id="${esc(e.id)}" tabindex="0" aria-label="${esc(e.title)}">
       <div class="card-poster">${posterHTML(e, e.idx)}</div>
       <div class="card-body">
-        <div class="card-meta"><span class="idx">${e.idx}</span><span class="time">${esc(timeRange(e))}</span>${badge}</div>
-        <h3>${esc(e.title)}</h3>
+        <div class="card-meta"><span class="idx">${e.idx}</span>${searching() ? `<span class="date">${esc(shortDate(e.date))}</span>` : ""}<span class="time">${esc(timeRange(e))}</span>${badge}</div>
+        <h3>${markTerms(e.title)}</h3>
         <p class="place">${e.places[0] ? `<i class="swatch" style="background:${okColor(e.places[0].color)}"></i>` : "◎ "}${esc(place)}</p>
         <div class="tags">${tags.join("")}</div>
       </div>
@@ -392,8 +415,33 @@
     </div>`;
   }
 
+  const shortDate = (d) => (d === state.today ? "TODAY" : fmt(d, { weekday: "short", month: "short", day: "numeric" }).toUpperCase());
+
+  function renderSearch(evs, onMap) {
+    $("#count").textContent = `${pad(evs.length)} RESULT${evs.length === 1 ? "" : "S"} FOR “${state.q.trim().toUpperCase()}” · ${pad(onMap.length)} ON MAP`
+      + (state.filters.size ? " · FILTERS ON" : "");
+    if (!evs.length) return `<div class="empty">
+      <svg viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="1.3">
+        <circle cx="52" cy="40" r="24"/><path d="M69 57l26 26"/><path d="M42 40h20" stroke-dasharray="3 3"/></svg>
+      <h4>NO MATCHES</h4>
+      <p>No upcoming event mentions “${esc(state.q.trim())}”${state.filters.size ? " with these filters on" : ""}. Try a different word.</p>
+    </div>`;
+    let html = "";
+    const live = evs.filter((e) => status(e) !== "past"), ended = evs.filter((e) => status(e) === "past");
+    for (const d of [...new Set(live.map((e) => e.date))]) {
+      const these = live.filter((e) => e.date === d);
+      html += `<div class="section-label">${esc(shortDate(d))} · ${pad(these.length)}</div>` + these.map(card).join("");
+    }
+    if (ended.length) html += `<div class="section-label">ENDED · ${pad(ended.length)}</div>` + ended.map(card).join("");
+    return html;
+  }
+
   function render(tick = false) {
     const evs = dayEvents();
+    if (searching()) {
+      const onMap = evs.filter((e) => e.places.length);
+      return paintList(renderSearch(evs, onMap), evs, onMap, tick);
+    }
     const total = state.data.events.filter((e) => e.date === state.day).length;
     const onMap = evs.filter((e) => e.places.length);
     const off = evs.filter((e) => !e.places.length);
@@ -408,6 +456,10 @@
     if (live(onMap).length) html += `<div class="section-label">ON THE MAP</div>` + live(onMap).map(card).join("");
     if (live(off).length) html += `<div class="section-label">VIRTUAL / BEYOND CAMPUS</div>` + live(off).map(card).join("");
     if (ended.length) html += `<div class="section-label">ENDED · ${pad(ended.length)}</div>` + ended.map(card).join("");
+    paintList(html, evs, onMap, tick);
+  }
+
+  function paintList(html, evs, onMap, tick) {
     const list = $("#list");
     const scroll = list.scrollTop;
     list.innerHTML = html;
@@ -563,9 +615,11 @@
       const el = document.createElement("div");
       el.className = `pin ${cls}`;
       el.dataset.ids = events.map((e) => e.id).join(" ");
-      const label = events.length === 1
-        ? `${events[0].idx} · ${events[0].start || "TBA"}`
-        : `${events.map((e) => e.idx).join("+")} · ${events.length} EVENTS`;
+      const label = searching()                 // results span several days, so show dates not numbers
+        ? (events.length === 1 ? `${shortDate(events[0].date)} · ${events[0].start || "TBA"}` : `${events.length} EVENTS`)
+        : events.length === 1
+          ? `${events[0].idx} · ${events[0].start || "TBA"}`
+          : `${events.map((e) => e.idx).join("+")} · ${events.length} EVENTS`;
       el.innerHTML = `<div class="pin-label">${esc(label)}<small>${esc(place.name)}</small></div><div class="pin-stem"></div><div class="pin-dot"></div>`;
       el.title = events.map((e) => `${e.start || ""} ${e.title}`).join("\n");
       el.style.zIndex = cls === "now" ? 3 : cls === "past" ? 1 : 2;
@@ -576,7 +630,7 @@
         const box = document.createElement("div");
         box.className = "pop";
         box.innerHTML = `<h5>${esc(place.name.toUpperCase())}</h5>` + events.map((e) =>
-          `<button data-id="${esc(e.id)}">${esc(e.idx)} · ${esc(timeRange(e))}<b>${esc(e.title)}</b></button>`).join("");
+          `<button data-id="${esc(e.id)}">${esc(searching() ? shortDate(e.date) : e.idx)} · ${esc(timeRange(e))}<b>${esc(e.title)}</b></button>`).join("");
         box.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => openEvent(events.find((e) => e.id === b.dataset.id))));
         state.popup = new maplibregl.Popup({ offset: 40, closeButton: false, maxWidth: "280px" })
           .setLngLat([place.lng, place.lat]).setDOMContent(box).addTo(map);
@@ -776,6 +830,21 @@
   $("#filter-panel").addEventListener("click", onFilterClick);
   $("#filter-clear").addEventListener("click", () => { state.filters.clear(); renderFilterPanel(); render(); });
 
+  let searchTimer = null;
+  function setQuery(q, rerender = true) {
+    state.q = q;
+    if ($("#search").value !== q) $("#search").value = q;
+    $("#search-clear").hidden = !q;
+    $("#days").classList.toggle("searching", searching());
+    if (!rerender) return;
+    render();
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(frameDay, 500);        // re-frame the map once typing pauses
+  }
+  $("#search").addEventListener("input", (ev) => { if (state.data) setQuery(ev.target.value); });
+  $("#search").addEventListener("keydown", (ev) => { if (ev.key === "Escape" && state.q) { ev.preventDefault(); setQuery(""); } });
+  $("#search-clear").addEventListener("click", () => { setQuery(""); $("#search").focus(); });
+
   function tickClock() {
     const t = new Date().toLocaleString("en-US", { timeZone: TZ, weekday: "short", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
     $("#clock").textContent = t.toUpperCase().replace(/,/g, " ·") + " ET";
@@ -784,6 +853,8 @@
   async function load() {
     const res = await fetch("data/events.json", { cache: "no-cache" });
     state.data = await res.json();
+    const perDay = {};                      // number events within each day (01, 02 …), as shown on cards + pins
+    for (const e of state.data.events) e.idx = pad((perDay[e.date] = (perDay[e.date] || 0) + 1));
     const u = state.data.lastUpdated || "";
     $("#updated").textContent = `SHEET SYNCED ${u.replace("T", " · ")} ET`;
   }
