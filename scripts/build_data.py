@@ -6,6 +6,7 @@ Usage:  SHEET_ID=<google sheet id> python scripts/build_data.py
 The sheet ID is never written to the repo (store it as a GitHub secret).
 """
 import csv
+import hashlib
 import html
 import io
 import json
@@ -251,7 +252,7 @@ def main():
     last = today + timedelta(days=DAYS_AHEAD)
     events, skipped_personal = [], 0
 
-    for i, r in enumerate(rows):
+    for r in rows:
         try:
             d = datetime.strptime(r.get("Date", "").strip(), "%Y-%m-%d").date()
         except ValueError:
@@ -279,7 +280,7 @@ def main():
 
         poster = overrides.get(title) or find_poster(link, poster_cache)
         events.append({
-            "id": f"{d.isoformat()}-{i}",
+            "id": None,                      # filled in by assign_ids() below
             "date": d.isoformat(),
             "title": title,
             "about": about,
@@ -303,6 +304,7 @@ def main():
         })
 
     events.sort(key=lambda e: (e["date"], minutes(e["start"]), e["title"]))
+    assign_ids(events)
     save_json("events.json", {
         "lastUpdated": now_et().strftime("%Y-%m-%dT%H:%M"),
         "events": events,
@@ -310,6 +312,34 @@ def main():
     save_json("places.json", places)
     save_json("poster_cache.json", poster_cache)
     print(f"wrote {len(events)} events ({skipped_personal} personal rows removed)")
+
+
+def assign_ids(events):
+    """Give each event an ID that stays the same between daily builds.
+
+    The ID is the date plus a short hash of the title, so adding, removing or
+    reordering rows in the sheet never changes another event's ID, and editing
+    a time or place keeps the ID too. Only when two events share a date and title
+    (e.g. two sessions) does the start time go into the hash to tell them apart.
+    """
+    def norm(t):
+        return re.sub(r"\s+", " ", t or "").strip().lower()
+
+    def h(*parts):
+        return hashlib.sha1("|".join(map(norm, parts)).encode("utf-8")).hexdigest()[:8]
+
+    by_title = {}
+    for e in events:
+        by_title.setdefault((e["date"], norm(e["title"])), []).append(e)
+    seen = set()
+    for e in events:
+        twins = len(by_title[(e["date"], norm(e["title"]))]) > 1
+        base = f'{e["date"]}-{h(e["title"], e["start"]) if twins else h(e["title"])}'
+        eid, n = base, 2
+        while eid in seen:                     # same date, title and time: number them
+            eid, n = f"{base}-{n}", n + 1
+        seen.add(eid)
+        e["id"] = eid
 
 
 def minutes(t):
