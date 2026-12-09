@@ -1,214 +1,6 @@
 {
-  "lastUpdated": "2026-12-07T22:07",
+  "lastUpdated": "2026-12-08T19:16",
   "events": [
-    {
-      "id": "2026-12-07-83",
-      "date": "2026-12-07",
-      "title": "MEAM Pancake Pick-Me-Up",
-      "about": "Mini pancakes and coffee to celebrate the end of the semester before finals. Restricted to MEAM students; first-come, first-served; bring your PennID.",
-      "organiser": "MEAM / Byron Lee, Graduate Program Coordinator",
-      "start": "10:00 AM",
-      "end": "11:30 AM",
-      "durationMin": 90,
-      "where": "Raisler Lounge (Towne 225)",
-      "campus": "On campus",
-      "virtual": false,
-      "places": [
-        {
-          "name": "Towne Building",
-          "lat": 39.95186,
-          "lng": -75.19093,
-          "color": "#a4553f",
-          "kind": "building"
-        }
-      ],
-      "food": "Yes — mini pancakes and coffee",
-      "free": "Not stated in email — no cost mentioned",
-      "cost": "likely-free",
-      "registration": null,
-      "link": null,
-      "linkNote": null,
-      "notes": "Pancake quantities limited.",
-      "category": "food",
-      "poster": null
-    },
-    {
-      "id": "2026-12-07-84",
-      "date": "2026-12-07",
-      "title": "Made in Philadelphia Holiday Market (ongoing)",
-      "about": "Holiday market with local artisans, designers, crafters and jewelers selling holiday-inspired handmade goods. Runs 13 Nov 2026 – 1 Jan 2027; Sun–Thu 12–8pm.",
-      "organiser": "Made in Philadelphia Holiday Market (listed by ISSS)",
-      "start": "12:00 PM",
-      "end": "8:00 PM",
-      "durationMin": 480,
-      "where": "Dilworth Park",
-      "campus": "Off campus — Philly",
-      "virtual": false,
-      "places": [],
-      "food": "Yes — seasonal treats available to buy (not stated as free)",
-      "free": "Yes — admission is free",
-      "cost": "free",
-      "registration": null,
-      "link": null,
-      "linkNote": null,
-      "notes": "Ongoing multi-day event that includes today. Sun–Thu hours, so it is open today (Monday).",
-      "category": "festive",
-      "poster": null
-    },
-    {
-      "id": "2026-12-07-85",
-      "date": "2026-12-07",
-      "title": "Self-Care Goodie Bags (Graduate Wellness Week)",
-      "about": "Graduate Wellness Week event. No further detail in the email text.",
-      "organiser": "Graduate Student Center",
-      "start": "12:30 PM",
-      "end": null,
-      "durationMin": null,
-      "where": null,
-      "campus": "On campus",
-      "virtual": false,
-      "places": [],
-      "food": null,
-      "free": "Yes — Graduate Wellness Week is described as free events in the newsletter",
-      "cost": "free",
-      "registration": "Yes",
-      "link": null,
-      "linkNote": null,
-      "notes": null,
-      "category": "social",
-      "poster": null
-    },
-    {
-      "id": "2026-12-07-86",
-      "date": "2026-12-07",
-      "title": "Fall Study Breaks for Penn Students",
-      "about": "Drop-in study break for Penn students: free snacks, drinks and hands-on crafts in a relaxed open-house setting. Hosted by the Arthur Ross Gallery, the Department of the History of Art and the Department of History. Also Tue 12/8 and Wed 12/9, same time and place.",
-      "organiser": "Arthur Ross Gallery, Department of the History of Art, Department of History",
-      "start": "1:00 PM",
-      "end": "3:00 PM",
-      "durationMin": 120,
-      "where": "Fisher Fine Arts Library Lobby",
-      "campus": "On campus",
-      "virtual": false,
-      "places": [
-        {
-          "name": "Arthur Ross Gallery",
-          "lat": 39.9516,
-          "lng": -75.19272,
-          "color": "#b04a33",
-          "kind": "building"
-        }
-      ],
-      "food": "Yes — free snacks and drinks",
-      "free": "Yes — drop-in open house, free snacks and drinks",
-      "cost": "free",
-      "registration": null,
-      "link": null,
-      "linkNote": null,
-      "notes": null,
-      "category": "festive",
-      "poster": null
-    },
-    {
-      "id": "2026-12-07-87",
-      "date": "2026-12-07",
-      "title": "Climbing Wall (Graduate Wellness Week)",
-      "about": "Graduate Wellness Week event. No further detail in the email text.",
-      "organiser": "Graduate Student Center",
-      "start": "2:30 PM",
-      "end": null,
-      "durationMin": null,
-      "where": null,
-      "campus": "On campus",
-      "virtual": false,
-      "places": [],
-      "food": null,
-      "free": "Yes — Graduate Wellness Week is described as free events in the newsletter",
-      "cost": "free",
-      "registration": "Yes",
-      "link": null,
-      "linkNote": null,
-      "notes": null,
-      "category": "social",
-      "poster": null
-    },
-    {
-      "id": "2026-12-07-89",
-      "date": "2026-12-07",
-      "title": "'Cultivating Harmony Within: A Journey Through Music and Zen'",
-      "about": "Evening exploring music, mindfulness and inner well-being with concert pianist and longtime Zen meditation practitioner Charlotte Hu — live piano performance, personal reflections and guided Zen meditation, to relax and recharge as the fall semester ends.",
-      "organiser": "Cora Ingrum Center (newsletter listing)",
-      "start": "7:00 PM",
-      "end": null,
-      "durationMin": null,
-      "where": "ARCH 208, 3601 Locust Walk",
-      "campus": "On campus",
-      "virtual": false,
-      "places": [
-        {
-          "name": "ARCH",
-          "lat": 39.95234,
-          "lng": -75.19521,
-          "color": "#b47257",
-          "kind": "building"
-        }
-      ],
-      "food": "Yes — complimentary gourmet desserts will be served",
-      "free": "Not stated in email",
-      "cost": "unknown",
-      "registration": null,
-      "link": null,
-      "linkNote": null,
-      "notes": "'Learn More' link in the newsletter is an info link, not a registration form. End time not stated.",
-      "category": "festive",
-      "poster": null
-    },
-    {
-      "id": "2026-12-07-91",
-      "date": "2026-12-07",
-      "title": "Holidays in Franklin Square / LumiNature / Peddler's Village / Holiday Garden Railway (ongoing)",
-      "about": "Same ongoing Philly holiday events — Franklin Square & LumiNature 5–9pm, Peddler's Village 10am–9pm, Holiday Garden Railway 4:30–8pm.",
-      "organiser": "Listed by ISSS",
-      "start": "Various",
-      "end": null,
-      "durationMin": null,
-      "where": "Franklin Square; Philadelphia Zoo; Peddler's Village; Morris Arboretum",
-      "campus": "Off campus — Philly",
-      "virtual": false,
-      "places": [],
-      "food": "Yes — food/drink available to buy at most",
-      "free": "Mixed — Peddler's Village admission free; others not stated",
-      "cost": "partly-free",
-      "registration": null,
-      "link": null,
-      "linkNote": null,
-      "notes": "Grouped to avoid repeating 4 rows every day; full details on the 2026-11-23 sheet.",
-      "category": "festive",
-      "poster": null
-    },
-    {
-      "id": "2026-12-07-90",
-      "date": "2026-12-07",
-      "title": "PSPDG Science Policy Trip to Harrisburg — Day 2: Hill Day",
-      "about": "Meetings with legislators / executive agencies / governor's office, 12–12:45pm Tour of the Capitol Complex, afternoon meetings continue.",
-      "organiser": "PSPDG (Penn Science Policy and Diplomacy Group)",
-      "start": "Morning",
-      "end": "Afternoon",
-      "durationMin": 480,
-      "where": "Capitol Complex, Harrisburg, PA",
-      "campus": "Off campus — Harrisburg",
-      "virtual": false,
-      "places": [],
-      "food": null,
-      "free": "Not stated in email",
-      "cost": "unknown",
-      "registration": "Yes",
-      "link": "https://forms.gle/hwQDTBVZiEHV1sUP6",
-      "linkNote": null,
-      "notes": "Same RSVP form as Day 1. RSVP closes end of day Tue Dec 1 (per PSPDG reminder, 30 Nov 2026).",
-      "category": "social",
-      "poster": null
-    },
     {
       "id": "2026-12-08-93",
       "date": "2026-12-08",
@@ -259,7 +51,7 @@
       "registration": null,
       "link": null,
       "linkNote": null,
-      "notes": "Listed on the Dec 8 sheet only; the offer runs Dec 8–17. Hours shown are for Tue Dec 8 (Tue–Thu 9am–3pm).",
+      "notes": "Runs Dec 8–17; hours shown are for Tue Dec 8 (Tue–Thu 9am–3pm). Also listed on the Dec 9 sheet.",
       "category": "festive",
       "poster": null
     },
@@ -504,6 +296,37 @@
     {
       "id": "2026-12-09-103",
       "date": "2026-12-09",
+      "title": "Free Coffee or Tea at the Penn Museum Cafe (Dec 8–17)",
+      "about": "Finals-week perk for all Penn students: show your Penn ID at the Museum Cafe for a free coffee or tea. Runs Dec 8–17. Cafe hours: Tue–Thu 9am–3pm, Fri–Sat 10am–3pm, Sun 10:30am–2:30pm.",
+      "organiser": "Penn Museum Students",
+      "start": "9:00 AM",
+      "end": "3:00 PM",
+      "durationMin": 360,
+      "where": "Museum Cafe, Penn Museum",
+      "campus": "On campus",
+      "virtual": false,
+      "places": [
+        {
+          "name": "Penn Museum",
+          "lat": 39.94929,
+          "lng": -75.19203,
+          "color": "#bd6a42",
+          "kind": "building"
+        }
+      ],
+      "food": "Yes — free coffee or tea",
+      "free": "Yes — free with Penn ID",
+      "cost": "free",
+      "registration": null,
+      "link": null,
+      "linkNote": null,
+      "notes": "Runs Dec 8–17; hours shown are for Wed Dec 9 (Tue–Thu 9am–3pm). Also listed on the Dec 8 sheet.",
+      "category": "festive",
+      "poster": null
+    },
+    {
+      "id": "2026-12-09-104",
+      "date": "2026-12-09",
       "title": "Wellness Support Hours with Kendall Johnson",
       "about": "Drop-in wellness support hours with Kendall Johnson, Associate Director of Student Affairs (OAS) — a space to talk through academic challenges, adjusting to Penn, or anything on your mind. Also Wed Dec 16, same time and place.",
       "organiser": "OAS Student Affairs / Cora Ingrum Center",
@@ -533,7 +356,7 @@
       "poster": null
     },
     {
-      "id": "2026-12-09-104",
+      "id": "2026-12-09-106",
       "date": "2026-12-09",
       "title": "ESE Ph.D. Thesis Defense: 'Neurons, Pixels, and Bits: Co-Designed Electronic–Photonic Systems for Computing, Sensing, and Communication'",
       "about": "ESE PhD thesis defense on co-designed electronic–photonic systems for computing, sensing and communication.",
@@ -566,6 +389,29 @@
     {
       "id": "2026-12-09-105",
       "date": "2026-12-09",
+      "title": "Made in Philadelphia Holiday Market (ongoing)",
+      "about": "Holiday market with local artisans, designers, crafters and jewelers selling holiday-inspired handmade goods. Runs 13 Nov 2026 – 1 Jan 2027; Sun–Thu 12–8pm.",
+      "organiser": "Made in Philadelphia Holiday Market (listed by ISSS)",
+      "start": "12:00 PM",
+      "end": "8:00 PM",
+      "durationMin": 480,
+      "where": "Dilworth Park",
+      "campus": "Off campus — Philly",
+      "virtual": false,
+      "places": [],
+      "food": "Yes — seasonal treats available to buy (not stated as free)",
+      "free": "Yes — admission is free",
+      "cost": "free",
+      "registration": null,
+      "link": null,
+      "linkNote": null,
+      "notes": "Ongoing multi-day event that includes today.",
+      "category": "festive",
+      "poster": null
+    },
+    {
+      "id": "2026-12-09-107",
+      "date": "2026-12-09",
       "title": "Fall Study Breaks for Penn Students",
       "about": "Drop-in study break for Penn students: free snacks, drinks and hands-on crafts in a relaxed open-house setting. Hosted by the Arthur Ross Gallery, the Department of the History of Art and the Department of History. Also Mon 12/7 and Tue 12/8, same time and place.",
       "organiser": "Arthur Ross Gallery, Department of the History of Art, Department of History",
@@ -595,7 +441,7 @@
       "poster": null
     },
     {
-      "id": "2026-12-09-106",
+      "id": "2026-12-09-108",
       "date": "2026-12-09",
       "title": "Stitch & B$*@# (Graduate Wellness Week)",
       "about": "Graduate Wellness Week event (name as printed in the newsletter). No further detail in the email text.",
@@ -618,7 +464,7 @@
       "poster": null
     },
     {
-      "id": "2026-12-09-107",
+      "id": "2026-12-09-109",
       "date": "2026-12-09",
       "title": "Penn ELITE Fellowship 2027-2028 Information Session",
       "about": "Information session on Penn ELITE, a competitive full-time one-year healthcare-innovation fellowship combining commercialization projects, mentorship and training; for recent MS, PhD or MBA graduates and candidates with equivalent degrees or relevant experience.",
@@ -649,7 +495,7 @@
       "poster": null
     },
     {
-      "id": "2026-12-09-108",
+      "id": "2026-12-09-110",
       "date": "2026-12-09",
       "title": "PGWISE + GAPSA Cardio Dance Class (Grad Wellness Week)",
       "about": "Cardio dance class with GAPSA at Pottruck, part of Graduate Wellness Week (Dec 6–12). RSVP required.",
@@ -680,7 +526,7 @@
       "poster": null
     },
     {
-      "id": "2026-12-09-109",
+      "id": "2026-12-09-111",
       "date": "2026-12-09",
       "title": "PGWISE Holiday Happy Hour",
       "about": "Joint holiday happy hour with PGWISE, LTBGS and the Fontaine Doctoral Student Council: unwind after a long semester, swap stories with classmates and new friends, friendly competition over darts and drinks.",
@@ -703,7 +549,30 @@
       "poster": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1199028517%252F1756326361773%252F1%252Foriginal.20261202-001212%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C6000%252C3000%26s%3D3e9b793fdaa2ad3a24f4bc4037f85cec&w=940&q=75"
     },
     {
-      "id": "2026-12-10-110",
+      "id": "2026-12-09-112",
+      "date": "2026-12-09",
+      "title": "Holidays in Franklin Square / LumiNature / Peddler's Village / Holiday Garden Railway (ongoing)",
+      "about": "Same ongoing Philly holiday events as 23 Nov — Franklin Square & LumiNature 5–9pm, Peddler's Village 10am–9pm, Holiday Garden Railway 4:30–8pm.",
+      "organiser": "Listed by ISSS",
+      "start": "Various",
+      "end": null,
+      "durationMin": null,
+      "where": "Franklin Square; Philadelphia Zoo; Peddler's Village; Morris Arboretum",
+      "campus": "Off campus — Philly",
+      "virtual": false,
+      "places": [],
+      "food": "Yes — food/drink available to buy at most",
+      "free": "Mixed — Peddler's Village admission free; others not stated",
+      "cost": "partly-free",
+      "registration": null,
+      "link": null,
+      "linkNote": null,
+      "notes": "Grouped to avoid repeating 4 rows every day; full details on the 2026-11-23 sheet.",
+      "category": "festive",
+      "poster": null
+    },
+    {
+      "id": "2026-12-10-113",
       "date": "2026-12-10",
       "title": "ESE Ph.D. Thesis Defense: 'Scalable Electronic–Photonic Systems: from Ising Computing to Optical Communication'",
       "about": "ESE PhD thesis defense on scalable electronic–photonic systems, from Ising computing to optical communication.",
@@ -734,7 +603,7 @@
       "poster": null
     },
     {
-      "id": "2026-12-10-111",
+      "id": "2026-12-10-114",
       "date": "2026-12-10",
       "title": "'Load-Bearing Walls: Find the Story Your Work Cannot Stand Without'",
       "about": "Workshop on finding the essential story at the heart of your work, separating useful context from central meaning, and developing a narrative that holds up when questioned. Relevant to decks, portfolios, campaigns, research presentations, showcases and fellowship applications.",
@@ -757,7 +626,7 @@
       "poster": null
     },
     {
-      "id": "2026-12-10-113",
+      "id": "2026-12-10-116",
       "date": "2026-12-10",
       "title": "Fall 2026 Robotics MSE Thesis and Capstone Lightning Talks and Poster Session",
       "about": "Robotics MSE thesis and capstone lightning talks and poster session.",
@@ -788,7 +657,7 @@
       "poster": null
     },
     {
-      "id": "2026-12-10-112",
+      "id": "2026-12-10-115",
       "date": "2026-12-10",
       "title": "Relaxernoon: DIY Aromatherapy Rollers (Graduate Wellness Week)",
       "about": "Graduate Wellness Week event — make-your-own aromatherapy rollers. No further detail in the email text.",
@@ -811,7 +680,7 @@
       "poster": null
     },
     {
-      "id": "2026-12-10-114",
+      "id": "2026-12-10-117",
       "date": "2026-12-10",
       "title": "Free HIIT Class (Graduate Wellness Week)",
       "about": "Graduate Wellness Week fitness class. No further detail in the email text.",
@@ -834,7 +703,7 @@
       "poster": null
     },
     {
-      "id": "2026-12-10-115",
+      "id": "2026-12-10-118",
       "date": "2026-12-10",
       "title": "PASH / PARS Application Review — Volunteer Virtual Office Hours",
       "about": "PGWISE volunteers review applications and answer questions for prospective high school students applying to Penn Academy for Skin Health / Penn Academy for Reproductive Sciences. This is a volunteering slot, not a public event.",
@@ -857,7 +726,7 @@
       "poster": null
     },
     {
-      "id": "2026-12-11-116",
+      "id": "2026-12-11-119",
       "date": "2026-12-11",
       "title": "Pour & Pause: A Candle-Making Workshop",
       "about": "Grad Center candle-making workshop, part of Graduate Wellness Week (Dec 6–12). No further detail in the email text.",
@@ -880,7 +749,7 @@
       "poster": null
     },
     {
-      "id": "2026-12-11-117",
+      "id": "2026-12-11-120",
       "date": "2026-12-11",
       "title": "MEAM Seminar: 'Wall-pressure Measurements Beneath High Reynolds Number Turbulent Boundary Layers'",
       "about": "MEAM seminar on wall-pressure measurements beneath high Reynolds number turbulent boundary layers.",
@@ -911,7 +780,7 @@
       "poster": null
     },
     {
-      "id": "2026-12-11-118",
+      "id": "2026-12-11-121",
       "date": "2026-12-11",
       "title": "Tours for 250: Black Writing and Writers in American Art",
       "about": "Dr. P. Gabrielle Foreman leads a discussion in 'A Nation of Artists' on how Black visual and literary arts intersect and inspire each other. Headsets provided.",
@@ -934,7 +803,7 @@
       "poster": null
     },
     {
-      "id": "2026-12-11-120",
+      "id": "2026-12-11-123",
       "date": "2026-12-11",
       "title": "BE Doctoral Dissertation Defense — Shruthi Murali",
       "about": "Bioengineering doctoral dissertation defense.",
@@ -965,7 +834,7 @@
       "poster": null
     },
     {
-      "id": "2026-12-11-119",
+      "id": "2026-12-11-122",
       "date": "2026-12-11",
       "title": "Coffee, Crafts & Conversations: A Casual Wellness Social",
       "about": "Casual wellness social — coffee, coloring, simple crafts and conversation with fellow students. Exclusively for Penn students, faculty and staff.",
@@ -996,7 +865,7 @@
       "poster": null
     },
     {
-      "id": "2026-12-11-121",
+      "id": "2026-12-11-124",
       "date": "2026-12-11",
       "title": "Friday Night: Holiday Jazz & Artist Market",
       "about": "Live music from The One People Band in the Great Stair Hall (sets 5:30, 6:30, 7:30pm) and Philly Artist Holiday Market on the Forum Balcony, 5:00–8:00pm.",
@@ -1019,7 +888,7 @@
       "poster": null
     },
     {
-      "id": "2026-12-12-122",
+      "id": "2026-12-12-125",
       "date": "2026-12-12",
       "title": "Marcel Duchamp Early Morning Guided Tours",
       "about": "Early morning guided tour of the Marcel Duchamp exhibition before the museum opens, with a Museum Guide. Tour duration one hour; two start times, 9:15 and 9:30 a.m.",
@@ -1042,7 +911,7 @@
       "poster": null
     },
     {
-      "id": "2026-12-12-123",
+      "id": "2026-12-12-126",
       "date": "2026-12-12",
       "title": "Egypt Galleries Opening Celebration",
       "about": "Celebration of the opening of the Penn Museum's new Egypt galleries, 100 years in the making — explore the galleries, step inside the 4,300-year-old Tomb Chapel of Kaipure, Egyptian hand-puppet theater, hieroglyph writing, music, storytelling, games and hands-on activities.",
@@ -1073,7 +942,7 @@
       "poster": null
     },
     {
-      "id": "2026-12-12-124",
+      "id": "2026-12-12-127",
       "date": "2026-12-12",
       "title": "'52 Weeks of Firsts' ENIAC Celebration",
       "about": "Celebration of ENIAC, the world's first general-purpose programmable electronic computer, developed at Penn Engineering in the 1940s, as part of the nation's 250th anniversary '52 Weeks of Firsts'. Program 11:00–11:30am in Skirkanich Hall Ground Floor Lobby; ENIAC Open House 11:30am–1:00pm in Moore Building Ground Floor.",
@@ -1111,7 +980,7 @@
       "poster": null
     },
     {
-      "id": "2026-12-12-125",
+      "id": "2026-12-12-128",
       "date": "2026-12-12",
       "title": "Interschool Jingle Mingle",
       "about": "Interschool holiday mixer hosted by GSEG, SASGov, BGSA and LPSGov.",
@@ -1134,7 +1003,7 @@
       "poster": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1199074721%252F2311546224153%252F1%252Foriginal.20261202-173845%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D62e31e6a9303802443058b16918cfacf&w=940&q=75"
     },
     {
-      "id": "2026-12-15-126",
+      "id": "2026-12-15-129",
       "date": "2026-12-15",
       "title": "HTMT Holiday Market (6th Annual How To Make Things Holiday Market)",
       "about": "Holiday market featuring products created in the Engineering Studios by students using digital fabrication and small-batch production processes — Philly themed pillows, cafe inspired candles, ramen lamps and more. Kid friendly; window shoppers and inspo seekers welcome.",
@@ -1165,7 +1034,7 @@
       "poster": null
     },
     {
-      "id": "2026-12-15-127",
+      "id": "2026-12-15-130",
       "date": "2026-12-15",
       "title": "December GSEG GA Meeting",
       "about": "GSEG General Assembly meeting. Attendance is mandatory for GSEG reps, but all SEAS students are invited to attend to learn about GSEG updates.",
@@ -1196,7 +1065,7 @@
       "poster": null
     },
     {
-      "id": "2026-12-16-128",
+      "id": "2026-12-16-131",
       "date": "2026-12-16",
       "title": "Wellness Support Hours with Kendall Johnson",
       "about": "Drop-in wellness support hours with Kendall Johnson, Associate Director of Student Affairs (OAS). Also Wed Dec 9, same time and place.",
@@ -1227,7 +1096,7 @@
       "poster": null
     },
     {
-      "id": "2026-12-17-129",
+      "id": "2026-12-17-132",
       "date": "2026-12-17",
       "title": "IHP Holiday Market Meetup",
       "about": "IHP meetup to explore the holiday vendors and activities at Dilworth Park. Free to join; holiday gifts and treats available to purchase. Limited to 25 people, first to sign up.",
