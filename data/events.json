@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T01:45",
+  "lastUpdated": "2026-12-16T16:53",
   "events": [
     {
       "id": "2026-12-16-167",
@@ -67,11 +67,11 @@
       "id": "2026-12-16-168",
       "date": "2026-12-16",
       "title": "Wellness Support Hours with Kendall Johnson",
-      "about": "Drop-in wellness support hours with Kendall Johnson, Associate Director of Student Affairs (OAS). Also Wed Dec 9, same time and place.",
+      "about": "Drop-in academic/wellness support hours with Kendall Johnson, Associate Director of Student Affairs (OAS). Also Wed Dec 9, same time and place.",
       "organiser": "OAS Student Affairs / Cora Ingrum Center",
       "start": "11:00 AM",
-      "end": null,
-      "durationMin": null,
+      "end": "12:00 PM",
+      "durationMin": 60,
       "where": "Cora Ingrum Center (Towne 211)",
       "campus": "On campus",
       "virtual": false,
@@ -90,7 +90,7 @@
       "registration": null,
       "link": null,
       "linkNote": null,
-      "notes": "Drop in or bring a friend; all Penn Engineering students welcome. End time not stated.",
+      "notes": "Drop in or bring a friend; all Penn Engineering students welcome. The 15 Dec email calls this Academic Support Drop-In Hours, Wed Dec 16, 11:00 AM-12:00 PM, Towne 211.",
       "category": "social",
       "poster": null
     },
@@ -203,6 +203,37 @@
       "poster": null
     },
     {
+      "id": "2026-12-16-174",
+      "date": "2026-12-16",
+      "title": "Finals Season: Cozy Corner (through Dec 17)",
+      "about": "Cozy Corner by the fireplace in Fisher Fine Arts Library during Reading Days and Finals season: coloring pages, sketching supplies, origami paper, puzzles, and tea (BYO mug). Free and open to Penn students, faculty, and staff. Listed as through Dec 17; no daily hours stated.",
+      "organiser": "Fisher Fine Arts Library (listed by Penn Today)",
+      "start": "Not stated",
+      "end": null,
+      "durationMin": null,
+      "where": "Cozy Corner by the fireplace, Fisher Fine Arts Library",
+      "campus": "On campus",
+      "virtual": false,
+      "places": [
+        {
+          "name": "Arthur Ross Gallery",
+          "lat": 39.9516,
+          "lng": -75.19272,
+          "color": "#b04a33",
+          "kind": "building"
+        }
+      ],
+      "food": "Yes — tea (BYO mug)",
+      "free": "Yes — free and open to Penn students, faculty, and staff",
+      "cost": "free",
+      "registration": null,
+      "link": null,
+      "linkNote": null,
+      "notes": "Ongoing through Thu Dec 17; daily hours not stated in email.",
+      "category": "food",
+      "poster": null
+    },
+    {
       "id": "2026-12-16-173",
       "date": "2026-12-16",
       "title": "Holidays in Franklin Square / LumiNature / Peddler's Village / Holiday Garden Railway (ongoing)",
@@ -226,7 +257,7 @@
       "poster": null
     },
     {
-      "id": "2026-12-17-174",
+      "id": "2026-12-17-175",
       "date": "2026-12-17",
       "title": "Free Coffee or Tea at the Penn Museum Cafe (Dec 8-17)",
       "about": "Finals-week perk for all Penn students: show your Penn ID at the Museum Cafe for a free coffee or tea. Runs Dec 8-17. Cafe hours: Tue-Thu 9am-3pm, Fri-Sat 10am-3pm, Sun 10:30am-2:30pm.",
@@ -257,7 +288,7 @@
       "poster": null
     },
     {
-      "id": "2026-12-17-175",
+      "id": "2026-12-17-176",
       "date": "2026-12-17",
       "title": "Made in Philadelphia Holiday Market (ongoing)",
       "about": "Holiday market with local artisans, designers, crafters and jewelers selling holiday-inspired handmade goods. Runs 13 Nov 2026 – 1 Jan 2027; Sun–Thu 12–8pm.",
@@ -280,7 +311,7 @@
       "poster": null
     },
     {
-      "id": "2026-12-17-176",
+      "id": "2026-12-17-177",
       "date": "2026-12-17",
       "title": "Your Next Career Move: How to Build and Use Your Network to Find Better Career Opportunities",
       "about": "Beyond Graduate School webinar series (see Dec 14 entry) — Career Advancers track, day 2. Replay available after the event.",
@@ -303,7 +334,30 @@
       "poster": null
     },
     {
-      "id": "2026-12-17-177",
+      "id": "2026-12-17-178",
+      "date": "2026-12-17",
+      "title": "MBA Case Prep Plan (Management Consulted)",
+      "about": "Case prep plan designed for MBAs ahead of January first-round MBB interviews: what to focus on, what to skip, and how to tell if prep is working. Coach Kabreya Ghaderi, who landed internship offers from all 3 MBB firms as an MBA.",
+      "organiser": "Management Consulted",
+      "start": "5:00 PM",
+      "end": null,
+      "durationMin": null,
+      "where": null,
+      "campus": null,
+      "virtual": false,
+      "places": [],
+      "food": null,
+      "free": "Yes — 'Free' in duplicate email subject ('Free: MBA case prep plan')",
+      "cost": "free",
+      "registration": "Yes",
+      "link": "https://managementconsulted.com/event/how-should-first-year-mbas-spend-winter-break-before-mbb-interviews/",
+      "linkNote": null,
+      "notes": "Thu Dec 17 at 5PM ET. End time and location/format not stated in email.",
+      "category": "social",
+      "poster": "https://assets.managementconsulted.com/app/uploads/2026/11/24090827/Thumbnail_MBA-Case-Prep-Crash-Course_Dec-2026_Kabreya-Ghaderi.jpg"
+    },
+    {
+      "id": "2026-12-17-179",
       "date": "2026-12-17",
       "title": "IHP Holiday Market Meetup",
       "about": "IHP meetup to explore the holiday vendors and activities at Dilworth Park. Free to join; holiday gifts and treats available to purchase. Limited to 25 people, first to sign up.",
@@ -326,7 +380,38 @@
       "poster": null
     },
     {
-      "id": "2026-12-17-178",
+      "id": "2026-12-17-181",
+      "date": "2026-12-17",
+      "title": "Finals Season: Cozy Corner (through Dec 17)",
+      "about": "Cozy Corner by the fireplace in Fisher Fine Arts Library during Reading Days and Finals season: coloring pages, sketching supplies, origami paper, puzzles, and tea (BYO mug). Free and open to Penn students, faculty, and staff. Listed as through Dec 17; no daily hours stated.",
+      "organiser": "Fisher Fine Arts Library (listed by Penn Today)",
+      "start": "Not stated",
+      "end": null,
+      "durationMin": null,
+      "where": "Cozy Corner by the fireplace, Fisher Fine Arts Library",
+      "campus": "On campus",
+      "virtual": false,
+      "places": [
+        {
+          "name": "Arthur Ross Gallery",
+          "lat": 39.9516,
+          "lng": -75.19272,
+          "color": "#b04a33",
+          "kind": "building"
+        }
+      ],
+      "food": "Yes — tea (BYO mug)",
+      "free": "Yes — free and open to Penn students, faculty, and staff",
+      "cost": "free",
+      "registration": null,
+      "link": null,
+      "linkNote": null,
+      "notes": "Last day listed (through Dec 17); daily hours not stated in email.",
+      "category": "food",
+      "poster": null
+    },
+    {
+      "id": "2026-12-17-180",
       "date": "2026-12-17",
       "title": "Holidays in Franklin Square / LumiNature / Peddler's Village / Holiday Garden Railway (ongoing)",
       "about": "Same ongoing Philly holiday events — Franklin Square & LumiNature 5–9pm, Peddler's Village 10am–9pm, Holiday Garden Railway 4:30–8pm.",
@@ -349,7 +434,7 @@
       "poster": null
     },
     {
-      "id": "2026-12-29-179",
+      "id": "2026-12-29-182",
       "date": "2026-12-29",
       "title": "JBS Winter Gathering",
       "about": "Winter gathering for students on campus during break, hosted with alumni leadership groups (James Brister Society, Trustees Council of Penn Women, Penn Leadership Q) and University Life — join local volunteers for a hot meal or stop by for a grab-and-go meal.",
@@ -367,7 +452,7 @@
       "registration": "Yes",
       "link": null,
       "linkNote": null,
-      "notes": "Open to graduate and undergraduate students on campus during break.",
+      "notes": "Open to graduate and undergraduate students on campus during break. Confirmed 15 Dec: Tue Dec 29, 1:00-3:00pm, Sweeten Alumni House, hot meal / grab-and-go, register.",
       "category": "food",
       "poster": null
     }
